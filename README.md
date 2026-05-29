@@ -42,20 +42,4 @@ Credentials are permanently linked to the wallet that earned them. The contract 
 
 The `accessGranted()` function allows access only when the caller's trust score meets the required threshold. Otherwise, the transaction reverts with an appropriate error message.
 
-## Repository Contents
 
-- `ChainProof.sol` – Smart contract source code
-- `Successful_Transaction.jpeg` – Successful access check
-- `Failed_Transaction.jpeg` – Failed access check with revert message
-
-## Tech Stack
-
-- Solidity
-- Remix IDE
-- Ethereum Virtual Machine (EVM)
-
-## Author
-
-Varad Fadte  
-B.Tech, Electrical and Electronics Engineering  
-IIT Guwahati
